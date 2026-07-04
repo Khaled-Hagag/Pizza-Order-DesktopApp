@@ -1,0 +1,25 @@
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.csproj.AssemblyReference.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.csproj.SuggestedBindingRedirects.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.Form1.resources
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.Properties.Resources.resources
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.csproj.GenerateResource.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\bin\Debug\Pizza.exe.config
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\bin\Debug\Pizza.exe
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\bin\Debug\Pizza.pdb
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.exe
+C:\Users\Acer\Dropbox\Personal\Advices\2021\14- C# Level1\Projects\Pizza\obj\Debug\Pizza.pdb
+C:\Users\khale\Downloads\Pizza (1)\Pizza\bin\Debug\Pizza.exe.config
+C:\Users\khale\Downloads\Pizza (1)\Pizza\bin\Debug\Pizza.exe
+C:\Users\khale\Downloads\Pizza (1)\Pizza\bin\Debug\Pizza.pdb
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.csproj.AssemblyReference.cache
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.exe.config
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.Form1.resources
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.Properties.Resources.resources
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.csproj.GenerateResource.cache
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.csproj.CoreCompileInputs.cache
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.exe
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.pdb
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.InvoiceForm.resources
+C:\Users\khale\Downloads\Pizza (1)\Pizza\bin\Debug\Guna.UI2.dll
+C:\Users\khale\Downloads\Pizza (1)\Pizza\obj\Debug\Pizza.csproj.Up2Date
